@@ -44,13 +44,17 @@ Outcomes expected:
 (python-service).
 
 app.py
+
 from flask import Flask
+
 import mysql.connector
-import os
+i
+mport os
 
 app = Flask(__name__)
 
 @app.route('/')
+
 def home():
     try:
         # Connect to MySQL using environment variables
@@ -84,6 +88,7 @@ if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000, debug=True)
 
 configmap.ymal
+
 apiVersion: v1
 kind: ConfigMap
 metadata:
@@ -321,6 +326,7 @@ spec:
       nodePort: 30007
 
 repurirements.txt
+
 flask
 mysql-connector-python
 
